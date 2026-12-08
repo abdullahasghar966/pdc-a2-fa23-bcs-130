@@ -1,0 +1,14 @@
+{
+  "id": "abdullahasghar12/pdc-a2-fa23-bcs-130-bench",
+  "title": "pdc-a2-fa23-bcs-130-bench",
+  "code_file": "bench.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": ["dansbecker/food-101"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
+

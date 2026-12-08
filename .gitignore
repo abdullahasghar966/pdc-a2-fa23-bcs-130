@@ -1,0 +1,8 @@
+model.pt
+metrics.json
+out/
+stage/
+ckpt/
+food101/
+__pycache__/
+*.pyc

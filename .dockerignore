@@ -1,0 +1,12 @@
+.git
+data
+kaggle
+bench
+jenkins
+tools
+config
+out
+stage
+ckpt
+food101
+*.md
