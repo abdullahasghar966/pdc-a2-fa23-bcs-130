@@ -55,7 +55,8 @@ def split(seed, food_dir, tr=0.70, te=0.20):
 # ---------------------------------------------------------------- locate inputs
 def find_food101():
     for root, dirs, files in os.walk("/kaggle/input"):
-        if "meta" in dirs and "images" in dirs:
+        dirs[:] = [d for d in dirs if d != "__MACOSX"]      # skip Mac junk folder
+        if "meta" in dirs and "images" in dirs and os.path.isfile(os.path.join(root, "meta", "classes.txt")):
             return root
     return None
 
@@ -63,8 +64,7 @@ def find_food101():
 def find_file(name):
     hits = []
     for root, dirs, files in os.walk("/kaggle/input"):
-        if "images" in dirs:                       # never walk the 101k images
-            dirs[:] = [d for d in dirs if d != "images"]
+                dirs[:] = [d for d in dirs if d not in ("images", "__MACOSX")]   # never walk the 101k images or Mac junk
         if name in files:
             hits.append(os.path.join(root, name))
     return hits

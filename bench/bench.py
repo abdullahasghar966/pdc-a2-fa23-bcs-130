@@ -32,7 +32,12 @@ def split(seed, food_dir, tr=0.70, te=0.20):
     return train, test, reserved
 
 
-FOOD = next((r for r, d, f in os.walk("/kaggle/input") if "meta" in d and "images" in d), None)
+FOOD = None
+for r, d, f in os.walk("/kaggle/input"):
+    d[:] = [x for x in d if x != "__MACOSX"]
+    if "meta" in d and "images" in d and os.path.isfile(os.path.join(r, "meta", "classes.txt")):
+        FOOD = r
+        break
 if FOOD is None:
     sys.exit("Food-101 not found")
 classes = sorted(l.strip() for l in open(Path(FOOD) / "meta" / "classes.txt") if l.strip())
