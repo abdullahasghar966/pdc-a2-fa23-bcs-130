@@ -64,7 +64,7 @@ def find_food101():
 def find_file(name):
     hits = []
     for root, dirs, files in os.walk("/kaggle/input"):
-                dirs[:] = [d for d in dirs if d not in ("images", "__MACOSX")]   # never walk the 101k images or Mac junk
+        dirs[:] = [d for d in dirs if d not in ("images", "__MACOSX")]   # never walk the 101k images or Mac junk
         if name in files:
             hits.append(os.path.join(root, name))
     return hits
