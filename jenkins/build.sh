@@ -2,6 +2,7 @@
 # Jenkins "Execute shell" build step -- FA23-BCS-130
 # Needs (bound from Jenkins Credentials): KAGGLE_USERNAME, KAGGLE_KEY, DOCKER_USER, DOCKER_PASS
 set -euo pipefail
+export KAGGLE_USERNAME="${KAGGLE_USERNAME:-abdullahasghar12}"
 
 APP_URL="http://localhost:8000"
 APP_NAME="food101"
@@ -31,6 +32,7 @@ EOF
 kaggle datasets version -p stage -m "build $BUILD_NUMBER $BATCH_NAME"
 
 # wait until the new dataset version is ready
+sleep 30
 READY=""
 for i in $(seq 1 60); do
   S=$(kaggle datasets status "$BATCH_DS" 2>&1 || true)
