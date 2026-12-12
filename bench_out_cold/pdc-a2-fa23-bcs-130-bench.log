@@ -1,0 +1,12 @@
+[{"stream_name":"stdout","time":12.622170172,"data":"[   0.0 min] GPUs available: 2\n"}
+,{"stream_name":"stdout","time":48.89079145,"data":"[   0.6 min] synthetic: {'synthetic_img_per_s_1gpu': 342.6, 'synthetic_img_per_s_2gpu': 526.7}\n"}
+,{"stream_name":"stdout","time":534.383103585,"data":"[   8.7 min] 1 GPU full epoch (min): 8.09\n"}
+,{"stream_name":"stdout","time":737.290060859,"data":"[  12.1 min] 2 GPU full epoch (min): 3.38\n"}
+,{"stream_name":"stdout","time":737.2906534,"data":"[  12.1 min] RESULT {\"synthetic_img_per_s_1gpu\": 342.6, \"synthetic_img_per_s_2gpu\": 526.7, \"epoch_min_1gpu\": 8.09, \"epoch_min_2gpu\": 3.38, \"epoch_speedup\": 2.39, \"synthetic_speedup\": 1.54}\n"}
+,{"stream_name":"stderr","time":743.339859766,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":743.339889361,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":743.546993428,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":743.547018651,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":744.302078352,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":745.168622712,"data":"[NbConvertApp] Writing 306541 bytes to __results__.html\n"}
+]

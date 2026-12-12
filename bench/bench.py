@@ -108,6 +108,14 @@ def synthetic(ngpu, iters=60):
     torch.cuda.synchronize()
     return iters * bs / (time.time() - t)
 
+import concurrent.futures
+log("warming file cache ...")
+def _read(it):
+    with open(f"{FOOD}/images/{it[0]}.jpg", "rb") as fh:
+        return len(fh.read())
+with concurrent.futures.ThreadPoolExecutor(32) as ex:
+    list(ex.map(_read, items))
+log("cache warm")
 
 res = {}
 res["synthetic_img_per_s_1gpu"] = round(synthetic(1), 1)
