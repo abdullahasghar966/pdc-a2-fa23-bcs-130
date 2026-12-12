@@ -1,0 +1,8 @@
+{
+  "synthetic_img_per_s_1gpu": 343.4,
+  "synthetic_img_per_s_2gpu": 513.8,
+  "epoch_min_1gpu": 3.67,
+  "epoch_min_2gpu": 3.5,
+  "epoch_speedup": 1.05,
+  "synthetic_speedup": 1.5
+}
